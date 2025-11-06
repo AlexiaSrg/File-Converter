@@ -1,0 +1,168 @@
+2025-08-04 11:23:15 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 11:23:15 INFO  c.domain.service.ConversionService - Successfully wrote 2 records to output.json
+2025-08-04 11:23:15 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 11:23:15 WARN  c.domain.service.ConversionService - No valid people found to convert!
+2025-08-04 11:28:16 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 11:28:16 INFO  c.domain.service.ConversionService - Successfully wrote 2 records to output.json
+2025-08-04 11:28:16 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 11:28:16 WARN  c.domain.service.ConversionService - No valid people found to convert!
+2025-08-04 11:30:35 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 11:30:35 INFO  c.domain.service.ConversionService - Successfully wrote 2 records to output.json
+2025-08-04 11:30:35 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 11:30:35 WARN  c.domain.service.ConversionService - No valid people found to convert!
+2025-08-04 11:35:09 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 11:35:09 INFO  c.domain.service.ConversionService - Successfully wrote 2 records to output.json
+2025-08-04 11:35:09 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 11:35:09 WARN  c.domain.service.ConversionService - No valid people found to convert!
+2025-08-04 11:37:34 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 11:37:34 INFO  c.domain.service.ConversionService - Successfully wrote 2 records to output.json
+2025-08-04 11:37:34 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 11:37:34 WARN  c.domain.service.ConversionService - No valid people found to convert!
+2025-08-04 11:39:32 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 11:39:32 INFO  c.domain.service.ConversionService - Successfully wrote 2 records to output.json
+2025-08-04 11:39:32 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 11:39:32 WARN  c.domain.service.ConversionService - No valid people found to convert!
+2025-08-04 11:40:11 INFO  c.domain.service.ConversionService - Starting conversion: people.csv -> people.json
+2025-08-04 11:43:10 INFO  c.domain.service.ConversionService - Starting conversion: people.csv -> people.json
+2025-08-04 11:45:02 INFO  c.domain.service.ConversionService - Starting conversion: people.csv -> output.json
+2025-08-04 11:46:41 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.csv -> output.json
+2025-08-04 11:46:41 INFO  com.adapters.input.CsvReader - Read 3 records from CSV file src/main/resources/people.csv
+2025-08-04 11:46:41 INFO  com.adapters.output.JsonWriter - Writing JSON file: output.json
+2025-08-04 11:46:41 INFO  com.adapters.output.JsonWriter - Successfully wrote 3 records to JSON file output.json
+2025-08-04 11:46:41 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to output.json
+2025-08-04 11:48:14 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.csv -> output.xlsx
+2025-08-04 11:48:14 INFO  com.adapters.input.CsvReader - Read 3 records from CSV file src/main/resources/people.csv
+2025-08-04 11:48:15 INFO  com.adapters.output.XlsxWriter - Successfully wrote 3 records to XLSX file output.xlsx
+2025-08-04 11:48:15 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to output.xlsx
+2025-08-04 11:49:09 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 11:49:09 INFO  c.domain.service.ConversionService - Successfully wrote 2 records to output.json
+2025-08-04 11:49:09 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 11:49:09 WARN  c.domain.service.ConversionService - No valid people found to convert!
+2025-08-04 11:51:54 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 11:51:54 INFO  c.domain.service.ConversionService - Successfully wrote 2 records to output.json
+2025-08-04 11:51:54 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 11:51:54 WARN  c.domain.service.ConversionService - No valid people found to convert!
+2025-08-04 11:52:05 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.csv -> output.json
+2025-08-04 11:52:05 INFO  com.adapters.input.CsvReader - Read 3 records from CSV file src/main/resources/people.csv
+2025-08-04 11:52:05 INFO  com.adapters.output.JsonWriter - Writing JSON file: output.json
+2025-08-04 11:52:05 INFO  com.adapters.output.JsonWriter - Successfully wrote 3 records to JSON file output.json
+2025-08-04 11:52:05 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to output.json
+2025-08-04 11:52:15 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.csv -> output.xlsx
+2025-08-04 11:52:15 INFO  com.adapters.input.CsvReader - Read 3 records from CSV file src/main/resources/people.csv
+2025-08-04 11:52:16 INFO  com.adapters.output.XlsxWriter - Successfully wrote 3 records to XLSX file output.xlsx
+2025-08-04 11:52:16 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to output.xlsx
+2025-08-04 11:53:05 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.json -> output.csv
+2025-08-04 11:53:05 INFO  com.adapters.input.JsonReader - Reading JSON file: src/main/resources/people.json
+2025-08-04 11:53:05 INFO  com.adapters.input.JsonReader - Read 3 records from JSON file src/main/resources/people.json
+2025-08-04 11:53:05 INFO  com.adapters.output.CsvWriter - Successfully wrote 3 records to CSV file output.csv
+2025-08-04 11:53:05 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to output.csv
+2025-08-04 12:04:56 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 12:04:56 INFO  c.domain.service.ConversionService - Successfully wrote 2 records to output.json
+2025-08-04 12:04:56 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 12:04:56 WARN  c.domain.service.ConversionService - No valid people found to convert!
+2025-08-04 12:06:24 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.csv -> fisiereoutput/output.json
+2025-08-04 12:06:24 INFO  com.adapters.input.CsvReader - Read 3 records from CSV file src/main/resources/people.csv
+2025-08-04 12:06:24 INFO  com.adapters.output.JsonWriter - Writing JSON file: fisiereoutput/output.json
+2025-08-04 12:07:38 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.csv -> outputfiles/output.json
+2025-08-04 12:07:38 INFO  com.adapters.input.CsvReader - Read 3 records from CSV file src/main/resources/people.csv
+2025-08-04 12:07:38 INFO  com.adapters.output.JsonWriter - Writing JSON file: outputfiles/output.json
+2025-08-04 12:07:38 INFO  com.adapters.output.JsonWriter - Successfully wrote 3 records to JSON file outputfiles/output.json
+2025-08-04 12:07:38 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to outputfiles/output.json
+2025-08-04 12:11:08 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.json -> outputfiles/output.csv
+2025-08-04 12:11:08 INFO  com.adapters.input.JsonReader - Reading JSON file: src/main/resources/people.json
+2025-08-04 12:11:08 INFO  com.adapters.input.JsonReader - Read 3 records from JSON file src/main/resources/people.json
+2025-08-04 12:11:08 INFO  com.adapters.output.CsvWriter - Successfully wrote 3 records to CSV file outputfiles/output.csv
+2025-08-04 12:11:08 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to outputfiles/output.csv
+2025-08-04 12:11:52 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.xlsx -> outputfiles/output.csv
+2025-08-04 12:11:52 INFO  com.adapters.input.XlsxReader - Read 3 records from XLSX file src/main/resources/people.xlsx
+2025-08-04 12:11:52 INFO  com.adapters.output.CsvWriter - Successfully wrote 3 records to CSV file outputfiles/output.csv
+2025-08-04 12:11:52 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to outputfiles/output.csv
+2025-08-04 12:12:26 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.json -> outputfiles/output.xlsx
+2025-08-04 12:12:26 INFO  com.adapters.input.JsonReader - Reading JSON file: src/main/resources/people.json
+2025-08-04 12:12:26 INFO  com.adapters.input.JsonReader - Read 3 records from JSON file src/main/resources/people.json
+2025-08-04 12:12:26 INFO  com.adapters.output.XlsxWriter - Successfully wrote 3 records to XLSX file outputfiles/output.xlsx
+2025-08-04 12:12:26 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to outputfiles/output.xlsx
+2025-08-04 12:20:37 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 12:20:37 INFO  c.domain.service.ConversionService - Successfully wrote 2 records to output.json
+2025-08-04 12:20:37 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 12:20:37 WARN  c.domain.service.ConversionService - No valid people found to convert!
+2025-08-04 13:02:22 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 13:02:22 INFO  c.domain.service.ConversionService - Successfully wrote 2 records to output.json
+2025-08-04 13:02:22 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 13:02:22 WARN  c.domain.service.ConversionService - No valid people found to convert!
+2025-08-04 14:28:29 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 14:28:29 INFO  c.domain.service.ConversionService - Successfully wrote 2 records to output.json
+2025-08-04 14:28:29 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 14:28:29 WARN  c.domain.service.ConversionService - No valid people found to convert!
+2025-08-04 14:29:13 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.csv -> outputfiles/output.json
+2025-08-04 14:29:13 INFO  com.adapters.input.CsvReader - Read 3 records from CSV file src/main/resources/people.csv
+2025-08-04 14:29:13 INFO  com.adapters.output.JsonWriter - Writing JSON file: outputfiles/output.json
+2025-08-04 14:29:13 INFO  com.adapters.output.JsonWriter - Successfully wrote 3 records to JSON file outputfiles/output.json
+2025-08-04 14:29:13 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to outputfiles/output.json
+2025-08-04 14:30:09 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.csv -> outputfiles/output.xlsx
+2025-08-04 14:30:09 INFO  com.adapters.input.CsvReader - Read 3 records from CSV file src/main/resources/people.csv
+2025-08-04 14:30:10 INFO  com.adapters.output.XlsxWriter - Successfully wrote 3 records to XLSX file outputfiles/output.xlsx
+2025-08-04 14:30:10 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to outputfiles/output.xlsx
+2025-08-04 14:32:10 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.json -> outputfiles/output.csv
+2025-08-04 14:32:10 INFO  com.adapters.input.JsonReader - Reading JSON file: src/main/resources/people.json
+2025-08-04 14:32:10 INFO  com.adapters.input.JsonReader - Read 3 records from JSON file src/main/resources/people.json
+2025-08-04 14:32:10 INFO  com.adapters.output.CsvWriter - Successfully wrote 3 records to CSV file outputfiles/output.csv
+2025-08-04 14:32:10 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to outputfiles/output.csv
+2025-08-04 14:32:49 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.json -> outputfiles/output.xlsx
+2025-08-04 14:32:49 INFO  com.adapters.input.JsonReader - Reading JSON file: src/main/resources/people.json
+2025-08-04 14:32:49 INFO  com.adapters.input.JsonReader - Read 3 records from JSON file src/main/resources/people.json
+2025-08-04 14:32:49 INFO  com.adapters.output.XlsxWriter - Successfully wrote 3 records to XLSX file outputfiles/output.xlsx
+2025-08-04 14:32:49 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to outputfiles/output.xlsx
+2025-08-04 14:33:48 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.xlsx -> outputfiles/output.json
+2025-08-04 14:33:49 INFO  com.adapters.input.XlsxReader - Read 3 records from XLSX file src/main/resources/people.xlsx
+2025-08-04 14:33:49 INFO  com.adapters.output.JsonWriter - Writing JSON file: outputfiles/output.json
+2025-08-04 14:33:49 INFO  com.adapters.output.JsonWriter - Successfully wrote 3 records to JSON file outputfiles/output.json
+2025-08-04 14:33:49 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to outputfiles/output.json
+2025-08-04 14:38:43 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.xlsx -> outputfiles/output.csv
+2025-08-04 14:38:43 INFO  com.adapters.input.XlsxReader - Read 3 records from XLSX file src/main/resources/people.xlsx
+2025-08-04 14:38:43 INFO  com.adapters.output.CsvWriter - Successfully wrote 3 records to CSV file outputfiles/output.csv
+2025-08-04 14:38:43 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to outputfiles/output.csv
+2025-08-04 14:39:03 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.xlsx -> outputfiles/output.csv
+2025-08-04 14:39:03 INFO  com.adapters.input.XlsxReader - Read 3 records from XLSX file src/main/resources/people.xlsx
+2025-08-04 14:39:03 INFO  com.adapters.output.CsvWriter - Successfully wrote 3 records to CSV file outputfiles/output.csv
+2025-08-04 14:39:03 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to outputfiles/output.csv
+2025-08-04 14:39:19 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.csv -> outputfiles/output.xlsx
+2025-08-04 14:39:19 INFO  com.adapters.input.CsvReader - Read 3 records from CSV file src/main/resources/people.csv
+2025-08-04 14:39:20 INFO  com.adapters.output.XlsxWriter - Successfully wrote 3 records to XLSX file outputfiles/output.xlsx
+2025-08-04 14:39:20 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to outputfiles/output.xlsx
+2025-08-04 14:39:36 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.xlsx -> outputfiles/output.json
+2025-08-04 14:39:37 INFO  com.adapters.input.XlsxReader - Read 3 records from XLSX file src/main/resources/people.xlsx
+2025-08-04 14:39:37 INFO  com.adapters.output.JsonWriter - Writing JSON file: outputfiles/output.json
+2025-08-04 14:39:37 INFO  com.adapters.output.JsonWriter - Successfully wrote 3 records to JSON file outputfiles/output.json
+2025-08-04 14:39:37 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to outputfiles/output.json
+2025-08-04 16:17:35 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 16:17:35 INFO  c.domain.service.ConversionService - Successfully wrote 2 records to output.json
+2025-08-04 16:17:35 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 16:17:35 WARN  c.domain.service.ConversionService - No valid people found to convert!
+2025-08-04 16:17:57 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.csv -> outputfiles/output.xlsx
+2025-08-04 16:17:57 INFO  com.adapters.input.CsvReader - Read 3 records from CSV file src/main/resources/people.csv
+2025-08-04 16:17:57 INFO  com.adapters.output.XlsxWriter - Successfully wrote 3 records to XLSX file outputfiles/output.xlsx
+2025-08-04 16:17:57 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to outputfiles/output.xlsx
+2025-08-04 16:18:51 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.json -> outputfiles/output.csv
+2025-08-04 16:18:51 INFO  com.adapters.input.JsonReader - Reading JSON file: src/main/resources/people.json
+2025-08-04 16:18:52 INFO  com.adapters.input.JsonReader - Read 3 records from JSON file src/main/resources/people.json
+2025-08-04 16:18:52 INFO  com.adapters.output.CsvWriter - Successfully wrote 3 records to CSV file outputfiles/output.csv
+2025-08-04 16:18:52 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to outputfiles/output.csv
+2025-08-04 16:19:18 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 16:19:18 INFO  c.domain.service.ConversionService - Successfully wrote 2 records to output.json
+2025-08-04 16:19:18 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-04 16:19:18 WARN  c.domain.service.ConversionService - No valid people found to convert!
+2025-08-04 17:44:59 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.json -> outputfiles/output.xlsx
+2025-08-04 17:44:59 INFO  com.adapters.input.JsonReader - Reading JSON file: src/main/resources/people.json
+2025-08-04 17:44:59 INFO  com.adapters.input.JsonReader - Read 3 records from JSON file src/main/resources/people.json
+2025-08-04 17:44:59 INFO  com.adapters.output.XlsxWriter - Successfully wrote 3 records to XLSX file outputfiles/output.xlsx
+2025-08-04 17:44:59 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to outputfiles/output.xlsx
+2025-08-05 09:35:12 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-05 09:35:12 INFO  c.domain.service.ConversionService - Successfully wrote 2 records to output.json
+2025-08-05 09:35:12 INFO  c.domain.service.ConversionService - Starting conversion: input.csv -> output.json
+2025-08-05 09:35:12 WARN  c.domain.service.ConversionService - No valid people found to convert!
+2025-08-05 09:35:42 INFO  c.domain.service.ConversionService - Starting conversion: src/main/resources/people.xlsx -> outputfiles/output.json
+2025-08-05 09:35:43 INFO  com.adapters.input.XlsxReader - Read 3 records from XLSX file src/main/resources/people.xlsx
+2025-08-05 09:35:43 INFO  com.adapters.output.JsonWriter - Writing JSON file: outputfiles/output.json
+2025-08-05 09:35:43 INFO  com.adapters.output.JsonWriter - Successfully wrote 3 records to JSON file outputfiles/output.json
+2025-08-05 09:35:43 INFO  c.domain.service.ConversionService - Successfully wrote 3 records to outputfiles/output.json

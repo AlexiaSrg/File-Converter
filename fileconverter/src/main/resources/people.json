@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "firstName": "Ana",
+    "lastName": "Ionescu",
+    "email": "ana.ionescu@example.com",
+    "dateOfBirth": "1995-07-20"
+  },
+  {
+    "id": "2",
+    "firstName": "Mihai",
+    "lastName": "Popescu",
+    "email": "mihai.popescu@example.com",
+    "dateOfBirth": "12/05/1990"
+  },
+  {
+    "id": "3",
+    "firstName": "Elena",
+    "lastName": "Marinescu",
+    "email": "elena.marinescu@example.com",
+    "dateOfBirth": "15-08-1987"
+  }
+]

@@ -1,0 +1,16 @@
+com\ports\Reader.class
+com\application\FileConversionApp.class
+com\Main.class
+com\adapters\input\CsvReader.class
+com\adapters\output\CsvWriter.class
+com\adapters\input\JsonReader$1.class
+com\domain\service\ConversionService.class
+com\adapters\input\XlsxReader.class
+com\adapters\input\JsonReader.class
+com\utils\ValidationUtils.class
+com\domain\model\Person.class
+com\adapters\output\XlsxWriter.class
+com\ports\Writer.class
+com\config\AppConfig.class
+com\domain\model\Person$PersonBuilder.class
+com\adapters\output\JsonWriter.class

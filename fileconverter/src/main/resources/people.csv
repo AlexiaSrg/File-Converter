@@ -1,0 +1,4 @@
+id,firstName,lastName,email,dateOfBirth
+1,Ana,Ionescu,ana.ionescu@example.com,1995-07-20
+2,Mihai,Popescu,mihai.popescu@example.com,12/05/1990
+3,Elena,Marinescu,elena.marinescu@example.com,15-08-1987

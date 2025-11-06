@@ -1,0 +1,14 @@
+C:\Users\AlexiaSurugiu\Desktop\Coduri Java\fileconverter\src\main\java\com\config\AppConfig.java
+C:\Users\AlexiaSurugiu\Desktop\Coduri Java\fileconverter\src\main\java\com\adapters\input\CsvReader.java
+C:\Users\AlexiaSurugiu\Desktop\Coduri Java\fileconverter\src\main\java\com\adapters\input\JsonReader.java
+C:\Users\AlexiaSurugiu\Desktop\Coduri Java\fileconverter\src\main\java\com\ports\Writer.java
+C:\Users\AlexiaSurugiu\Desktop\Coduri Java\fileconverter\src\main\java\com\domain\model\Person.java
+C:\Users\AlexiaSurugiu\Desktop\Coduri Java\fileconverter\src\main\java\com\utils\ValidationUtils.java
+C:\Users\AlexiaSurugiu\Desktop\Coduri Java\fileconverter\src\main\java\com\adapters\input\XlsxReader.java
+C:\Users\AlexiaSurugiu\Desktop\Coduri Java\fileconverter\src\main\java\com\Main.java
+C:\Users\AlexiaSurugiu\Desktop\Coduri Java\fileconverter\src\main\java\com\ports\Reader.java
+C:\Users\AlexiaSurugiu\Desktop\Coduri Java\fileconverter\src\main\java\com\application\FileConversionApp.java
+C:\Users\AlexiaSurugiu\Desktop\Coduri Java\fileconverter\src\main\java\com\adapters\output\CsvWriter.java
+C:\Users\AlexiaSurugiu\Desktop\Coduri Java\fileconverter\src\main\java\com\adapters\output\JsonWriter.java
+C:\Users\AlexiaSurugiu\Desktop\Coduri Java\fileconverter\src\main\java\com\domain\service\ConversionService.java
+C:\Users\AlexiaSurugiu\Desktop\Coduri Java\fileconverter\src\main\java\com\adapters\output\XlsxWriter.java
